@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (keep sample, ignore real data)
+data/*.xlsx
+data/*.xls
+!data/.gitkeep
+!data/sample_data.xlsx
+
+# Output files
+output/*.docx
+output/*.pdf
+output/*.csv
+output/plots/
+!output/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+.pytest_cache/
